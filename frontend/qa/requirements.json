@@ -1,0 +1,91 @@
+
+[
+  {
+    "id": "REQ-001",
+    "feature": "Application availability",
+    "expected": "Application loads successfully without runtime errors",
+    "testPattern": "smoke",
+    "severity": "critical",
+    "risk": 10
+  },
+  {
+    "id": "REQ-002",
+    "feature": "Telemetry recovery",
+    "expected": "Detect telemetry disconnection and automatically recover without interrupting video",
+    "testPattern": "freshness and recovery",
+    "severity": "critical",
+    "risk": 10
+  },
+  {
+    "id": "REQ-003",
+    "feature": "Video fault isolation",
+    "expected": "Failure of one drone stream must not affect other streams and must recover automatically",
+    "testPattern": "FlytBase video fault",
+    "severity": "critical",
+    "risk": 10
+  },
+  {
+    "id": "REQ-004",
+    "feature": "Incident creation",
+    "expected": "Users can create incidents with GPS coordinates and access live drone telemetry",
+    "testPattern": "new incident",
+    "severity": "high",
+    "risk": 9
+  },
+  {
+    "id": "REQ-005",
+    "feature": "Live feeds and map stability",
+    "expected": "All four drone streams connect and incident map markers remain stable during telemetry updates",
+    "testPattern": "phase 1",
+    "severity": "high",
+    "risk": 8
+  },
+  {
+    "id": "REQ-006",
+    "feature": "Offline synchronization",
+    "expected": "Offline updates are queued and synchronized exactly once after reconnection",
+    "testPattern": "phase 2",
+    "severity": "critical",
+    "risk": 10
+  },
+  {
+    "id": "REQ-007",
+    "feature": "Low-bandwidth mode",
+    "expected": "Video streams pause to conserve bandwidth and resume when requested",
+    "testPattern": "phase 2",
+    "severity": "high",
+    "risk": 8
+  },
+  {
+    "id": "REQ-008",
+    "feature": "Drone request lifecycle",
+    "expected": "Drone requests can be created, accepted and completed",
+    "testPattern": "phase 3",
+    "severity": "high",
+    "risk": 8
+  },
+  {
+    "id": "REQ-009",
+    "feature": "Incident history and reporting",
+    "expected": "Incident history is maintained and can be exported",
+    "testPattern": "phase 4",
+    "severity": "medium",
+    "risk": 6
+  },
+  {
+    "id": "REQ-010",
+    "feature": "Guest collaboration",
+    "expected": "Multiple users can collaborate on the same incident",
+    "testPattern": "guest",
+    "severity": "high",
+    "risk": 9
+  },
+  {
+    "id": "REQ-011",
+    "feature": "Accessibility",
+    "expected": "Interface remains accessible across supported viewport sizes and color schemes",
+    "testPattern": "accessibility",
+    "severity": "medium",
+    "risk": 6
+  }
+]

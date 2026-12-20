@@ -1,0 +1,130 @@
+{
+  "timestamp": "2026-12-20T11:52:01.245Z",
+  "total": 10,
+  "passed": 10,
+  "failed": 0,
+  "errors": 0,
+  "results": [
+    {
+      "requirements": [
+        "REQ-001"
+      ],
+      "feature": "Application availability",
+      "testPattern": "smoke",
+      "severity": "critical",
+      "risk": 10,
+      "status": "PASS",
+      "duration": 5.111,
+      "evidence": "qa\\evidence\\REQ-001.json"
+    },
+    {
+      "requirements": [
+        "REQ-002"
+      ],
+      "feature": "Telemetry recovery",
+      "testPattern": "freshness and recovery",
+      "severity": "critical",
+      "risk": 10,
+      "status": "PASS",
+      "duration": 39.878,
+      "evidence": "qa\\evidence\\REQ-002.json"
+    },
+    {
+      "requirements": [
+        "REQ-003"
+      ],
+      "feature": "Video fault isolation",
+      "testPattern": "FlytBase video fault",
+      "severity": "critical",
+      "risk": 10,
+      "status": "PASS",
+      "duration": 26.707,
+      "evidence": "qa\\evidence\\REQ-003.json"
+    },
+    {
+      "requirements": [
+        "REQ-006",
+        "REQ-007"
+      ],
+      "feature": "Offline synchronization",
+      "testPattern": "phase 2",
+      "severity": "critical",
+      "risk": 10,
+      "status": "PASS",
+      "duration": 10.085,
+      "evidence": "qa\\evidence\\REQ-006.json"
+    },
+    {
+      "requirements": [
+        "REQ-004"
+      ],
+      "feature": "Incident creation",
+      "testPattern": "new incident",
+      "severity": "high",
+      "risk": 9,
+      "status": "PASS",
+      "duration": 8.286,
+      "evidence": "qa\\evidence\\REQ-004.json"
+    },
+    {
+      "requirements": [
+        "REQ-010"
+      ],
+      "feature": "Guest collaboration",
+      "testPattern": "guest",
+      "severity": "high",
+      "risk": 9,
+      "status": "PASS",
+      "duration": 11.775,
+      "evidence": "qa\\evidence\\REQ-010.json"
+    },
+    {
+      "requirements": [
+        "REQ-005"
+      ],
+      "feature": "Live feeds and map stability",
+      "testPattern": "phase 1",
+      "severity": "high",
+      "risk": 8,
+      "status": "PASS",
+      "duration": 7.589,
+      "evidence": "qa\\evidence\\REQ-005.json"
+    },
+    {
+      "requirements": [
+        "REQ-008"
+      ],
+      "feature": "Drone request lifecycle",
+      "testPattern": "phase 3",
+      "severity": "high",
+      "risk": 8,
+      "status": "PASS",
+      "duration": 13.279,
+      "evidence": "qa\\evidence\\REQ-008.json"
+    },
+    {
+      "requirements": [
+        "REQ-009"
+      ],
+      "feature": "Incident history and reporting",
+      "testPattern": "phase 4",
+      "severity": "medium",
+      "risk": 6,
+      "status": "PASS",
+      "duration": 17.255,
+      "evidence": "qa\\evidence\\REQ-009.json"
+    },
+    {
+      "requirements": [
+        "REQ-011"
+      ],
+      "feature": "Accessibility",
+      "testPattern": "accessibility",
+      "severity": "medium",
+      "risk": 6,
+      "status": "PASS",
+      "duration": 16.407,
+      "evidence": "qa\\evidence\\REQ-011.json"
+    }
+  ]
+}

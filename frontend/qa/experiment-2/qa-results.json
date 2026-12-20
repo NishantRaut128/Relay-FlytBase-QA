@@ -1,0 +1,202 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\91709\\Desktop\\Relay\\frontend\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/incident.spec.js",
+      "-g",
+      "phase 2"
+    ],
+    "configFile": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\playwright.config.js",
+    "rootDir": "C:/Users/91709/Desktop/Relay/frontend/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/91709/Desktop/Relay/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/91709/Desktop/Relay/frontend/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\tests",
+        "snapshotDir": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "baseURL": "http://localhost:8000",
+          "launchOptions": {},
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "qa-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "incident.spec.js",
+      "file": "incident.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "phase 2: offline outbox auto-flush and low-bandwidth mode",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13715,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('article').getByText(/Gas cylinder venting behind C/)\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('article').getByText(/Gas cylinder venting behind C/) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('article').getByText(/Gas cylinder venting behind C/)\u001b[22m\n\u001b[2m    24 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('article').getByText(/Gas cylinder venting behind C/)\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('article').getByText(/Gas cylinder venting behind C/) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('article').getByText(/Gas cylinder venting behind C/)\u001b[22m\n\u001b[2m    24 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n    at C:\\Users\\91709\\Desktop\\Relay\\frontend\\tests\\incident.spec.js:216:5",
+                    "location": {
+                      "file": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\tests\\incident.spec.js",
+                      "column": 5,
+                      "line": 216
+                    },
+                    "snippet": " \u001b[90m 214 |\u001b[39m   \u001b[36mawait\u001b[39m expect(\n \u001b[90m 215 |\u001b[39m     page\u001b[33m.\u001b[39mlocator(\u001b[32m\"article\"\u001b[39m)\u001b[33m.\u001b[39mgetByText(\u001b[35m/Gas cylinder venting behind C/\u001b[39m)\u001b[33m,\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 216 |\u001b[39m   )\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 217 |\u001b[39m   \u001b[36mawait\u001b[39m button(page\u001b[33m,\u001b[39m \u001b[32m\"Incident settings\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 218 |\u001b[39m   \u001b[36mawait\u001b[39m button(page\u001b[33m,\u001b[39m \u001b[32m\"Enable low-bandwidth mode\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 219 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m\"Escape\"\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\tests\\incident.spec.js",
+                        "column": 5,
+                        "line": 216
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('article').getByText(/Gas cylinder venting behind C/)\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('article').getByText(/Gas cylinder venting behind C/) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('article').getByText(/Gas cylinder venting behind C/)\u001b[22m\n\u001b[2m    24 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n \u001b[90m 214 |\u001b[39m   \u001b[36mawait\u001b[39m expect(\n \u001b[90m 215 |\u001b[39m     page\u001b[33m.\u001b[39mlocator(\u001b[32m\"article\"\u001b[39m)\u001b[33m.\u001b[39mgetByText(\u001b[35m/Gas cylinder venting behind C/\u001b[39m)\u001b[33m,\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 216 |\u001b[39m   )\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 217 |\u001b[39m   \u001b[36mawait\u001b[39m button(page\u001b[33m,\u001b[39m \u001b[32m\"Incident settings\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 218 |\u001b[39m   \u001b[36mawait\u001b[39m button(page\u001b[33m,\u001b[39m \u001b[32m\"Enable low-bandwidth mode\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 219 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m\"Escape\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\Users\\91709\\Desktop\\Relay\\frontend\\tests\\incident.spec.js:216:5\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-20T11:28:48.528Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-phase-2-offline-o-4a1ea-lush-and-low-bandwidth-mode\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-phase-2-offline-o-4a1ea-lush-and-low-bandwidth-mode\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-phase-2-offline-o-4a1ea-lush-and-low-bandwidth-mode\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-phase-2-offline-o-4a1ea-lush-and-low-bandwidth-mode\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\tests\\incident.spec.js",
+                    "column": 5,
+                    "line": 216
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "8d59fda46b326fa01c74-2f39c01289a591339364",
+          "file": "incident.spec.js",
+          "line": 201,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-20T11:28:47.712Z",
+    "duration": 17015.878,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

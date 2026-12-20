@@ -1,0 +1,128 @@
+{
+  "timestamp": "2026-12-20T10:56:09.544Z",
+  "totalGroups": 10,
+  "passedGroups": 8,
+  "failedGroups": 2,
+  "executionErrors": 0,
+  "detectedIssues": 2,
+  "bugs": [
+    {
+      "id": "BUG-001",
+      "title": "freshness and recovery",
+      "feature": "Telemetry recovery",
+      "relatedRequirements": [
+        "REQ-002"
+      ],
+      "severity": "critical",
+      "risk": 10,
+      "category": "Telemetry",
+      "probableCause": "Telemetry freshness or connection-state classification is incorrect",
+      "status": "Needs investigation",
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('dialog')\nExpected pattern: \u001b[32m/Telemetry:\\s*(Disconnected|Stale|Delayed)/i\u001b[39m\nReceived string:  \u001b[31m\"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (19s ago) · 16:04:02standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[39m\nTimeout: 20000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('dialog') with timeout 20000ms\u001b[22m\n\u001b[2m  - waiting for locator('dialog')\u001b[22m\n\u001b[2m    5 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (0s ago) · 16:03:44standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (2s ago) · 16:03:44standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    - locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m    - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (3s ago) · 16:03:44standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    - locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m    - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (2s ago) · 16:03:47standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (3s ago) · 16:03:47standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    3 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (4s ago) · 16:03:47standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    - locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m    - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (5s ago) · 16:03:47standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (6s ago) · 16:03:50standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (7s ago) · 16:03:50standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (8s ago) · 16:03:50standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    - locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m    - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (9s ago) · 16:03:50standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (9s ago) · 16:03:53standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (10s ago) · 16:03:53standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (11s ago) · 16:03:53standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    - locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m    - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (12s ago) · 16:03:53standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (13s ago) · 16:03:56standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (14s ago) · 16:03:56standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (15s ago) · 16:03:59standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    - locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m    - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (16s ago) · 16:03:59standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (17s ago) · 16:03:59standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (18s ago) · 16:03:59standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    2 × locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m      - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (18s ago) · 16:04:02standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n\u001b[2m    - locator resolved to <dialog open=\"\" aria-label=\"Drone details\">…</dialog>\u001b[22m\n\u001b[2m    - unexpected value \"Drone detailsdrone-2 · Optical · FlytBaseStream connectedFlytBase WebRTC · Telemetry: Live (19s ago) · 16:04:02standby · 134° · No warningsAltitude0 mBattery4%Speed0 m/sSatellites1818.50254, 73.75999Reference telemetry\"\u001b[22m\n",
+      "source": {
+        "file": "incident.spec.js",
+        "line": 40
+      },
+      "reproduction": {
+        "prerequisites": [
+          "Start FlytBase Docker simulator",
+          "Start Relay backend",
+          "Open terminal inside frontend"
+        ],
+        "command": "npx playwright test -g \"freshness and recovery\""
+      },
+      "evidence": "qa\\evidence\\REQ-002.json",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-freshness-and-recovery\\test-failed-1.png"
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-freshness-and-recovery\\video.webm"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-freshness-and-recovery\\error-context.md"
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-freshness-and-recovery\\trace.zip"
+        }
+      ],
+      "aiStatus": "AI analysis completed",
+      "aiDiagnosis": {
+        "category": "Test Failure",
+        "expectedBehavior": "The test expects the drone details dialog to contain text matching the regular expression `/Telemetry:\\s*(Disconnected|Stale|Delayed)/i`, indicating that the telemetry status transitions to Disconnected, Stale, or Delayed within the timeout period.",
+        "observedBehavior": "The dialog consistently displayed `Telemetry: Live (X s ago)` where the age incremented up to 19 seconds, failing to match the expected pattern for Disconnected, Stale, or Delayed telemetry.",
+        "probableRootCause": "The telemetry data stream remained active or continued to report 'Live' status during the test execution, preventing the UI component from switching its telemetry status state to Disconnected, Stale, or Delayed as the test condition required.",
+        "operationalImpact": "Low operational impact if this is solely a test environment or mock synchronization issue; however, if occurring in production, it indicates that stale or delayed telemetry might fail to trigger appropriate warning indicators in the drone details UI.",
+        "suggestedFix": "Investigate the test setup to ensure that the telemetry feed is correctly interrupted, mocked, or aged out during the 'freshness and recovery' test scenario. If the backend is behaving correctly, verify the threshold configuration that determines when telemetry transitions from Live to Stale or Delayed.",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "BUG-002",
+      "title": "phase 1: live feeds, quick presets and stable map markers",
+      "feature": "Live feeds and map stability",
+      "relatedRequirements": [
+        "REQ-005"
+      ],
+      "severity": "high",
+      "risk": 8,
+      "category": "Live feeds and map stability",
+      "probableCause": "Expected and actual application behaviour differ",
+      "status": "Needs investigation",
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+      "source": {
+        "file": "incident.spec.js",
+        "line": 156
+      },
+      "reproduction": {
+        "prerequisites": [
+          "Start FlytBase Docker simulator",
+          "Start Relay backend",
+          "Open terminal inside frontend"
+        ],
+        "command": "npx playwright test -g \"phase 1\""
+      },
+      "evidence": "qa\\evidence\\REQ-005.json",
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-phase-1-live-feed-db0a5-sets-and-stable-map-markers\\test-failed-1.png"
+        },
+        {
+          "name": "video",
+          "contentType": "video/webm",
+          "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-phase-1-live-feed-db0a5-sets-and-stable-map-markers\\video.webm"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-phase-1-live-feed-db0a5-sets-and-stable-map-markers\\error-context.md"
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "C:\\Users\\91709\\Desktop\\Relay\\frontend\\test-results\\incident-phase-1-live-feed-db0a5-sets-and-stable-map-markers\\trace.zip"
+        }
+      ],
+      "aiStatus": "AI analysis completed",
+      "aiDiagnosis": {
+        "category": "Live feeds and map stability",
+        "expectedBehavior": "The live feed, quick preset, or stable map marker condition evaluates to true as defined in the test assertion.",
+        "observedBehavior": "The test received false instead of the expected true value during the validation of live feeds, quick presets, or stable map markers.",
+        "probableRootCause": "A boolean state, condition check, or API response tied to the live feeds, quick presets, or map markers returned false due to a potential component state desynchronization, failed stream initialization, or incorrect preset configuration.",
+        "operationalImpact": "High severity failure affecting live feeds and map stability during emergency drone incident management, potentially impairing situational awareness and operator response times.",
+        "suggestedFix": "Investigate the specific assertion in the test suite corresponding to phase 1 live feeds and map markers, review the state management and network calls handling the live feeds or presets, and ensure conditions evaluate to true under test mock conditions.",
+        "confidence": "medium"
+      }
+    }
+  ]
+}
